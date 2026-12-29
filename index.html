@@ -1,0 +1,1658 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shafeek Maliyekkal | Senior Facade Draughtsman / Facade Technical Engineer</title>
+    <meta name="description" content="Professional portfolio of Shafeek Maliyekkal - Senior Facade Draughtsman & Facade Technical Engineer with 9+ years Facade experience and 5+ years Building Construction experience across SEVEN KSA, Sulaiman Habib Feature Wall, Duhail Qatar, Al Kawary Tower, Curtain Walls, and Fabrication Detailing.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        theme: {
+                            ivory: '#F7F5EE',       /* Primary warm architectural canvas */
+                            cream: '#EFECE2',       /* Soft stone surface / pill bars */
+                            surface: '#FFFFFF',     /* Pure crisp cards & CAD frames */
+                            olive: '#43502A',       /* Primary deep olive accent */
+                            oliveDark: '#313B1E',   /* Hover / deep accent */
+                            sage: '#6B7B49',        /* Secondary sage green accent */
+                            oliveTint: '#E9EDE0',   /* Soft tinted badges & icon wells */
+                            charcoal: '#1E2019',    /* Primary high-contrast headings */
+                            muted: '#5D6153',       /* Secondary readable body text */
+                            border: '#DDD8C9',      /* Subtle architectural hairline border */
+                            borderStrong: '#C8C1AE',/* Stronger rule / interactive hover */
+                            bronze: '#8C6226'       /* Subtle warm accent for Drive / archive */
+                        }
+                    },
+                    fontFamily: {
+                        heading: ['Outfit', 'sans-serif'],
+                        sans: ['Plus Jakarta Sans', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        :root {
+            --bg-ivory: #F7F5EE;
+            --bg-cream: #EFECE2;
+            --surface: #FFFFFF;
+            --olive: #43502A;
+            --olive-dark: #313B1E;
+            --sage: #6B7B49;
+            --charcoal: #1E2019;
+            --muted: #5D6153;
+            --border: #DDD8C9;
+        }
+
+        body {
+            background-color: var(--bg-ivory);
+            color: var(--charcoal);
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            overflow-x: hidden;
+        }
+
+        /* Subtle architectural drafting grid matching the warm stone aesthetic */
+        .drafting-grid {
+            background-size: 44px 44px;
+            background-image:
+                linear-gradient(to right, rgba(67, 80, 42, 0.045) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(67, 80, 42, 0.045) 1px, transparent 1px);
+        }
+
+        .section-alt {
+            background-color: #FFFFFF;
+        }
+
+        .section-cream {
+            background-color: #EFECE2;
+        }
+
+        /* Architectural eyebrow with extending hairline rule */
+        .eyebrow-rule {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.75rem;
+            font-size: 0.72rem;
+            font-weight: 700;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: var(--olive);
+        }
+        .eyebrow-rule::after {
+            content: '';
+            display: inline-block;
+            width: 56px;
+            height: 1px;
+            background-color: #B9B29E;
+        }
+
+        .card-arch {
+            background-color: #FFFFFF;
+            border: 1px solid #DDD8C9;
+            box-shadow: 0 8px 26px -10px rgba(30, 32, 25, 0.08);
+            transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+        }
+        .card-arch:hover {
+            border-color: rgba(67, 80, 42, 0.45);
+            box-shadow: 0 16px 36px -12px rgba(67, 80, 42, 0.16);
+            transform: translateY(-2px);
+        }
+
+        .card-cream {
+            background-color: #F7F5EE;
+            border: 1px solid #DDD8C9;
+            box-shadow: 0 8px 26px -10px rgba(30, 32, 25, 0.07);
+            transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+        }
+        .card-cream:hover {
+            border-color: rgba(67, 80, 42, 0.45);
+            box-shadow: 0 16px 36px -12px rgba(67, 80, 42, 0.14);
+            transform: translateY(-2px);
+        }
+
+        .hero-profile-card {
+            background: rgba(255, 255, 255, 0.94);
+            backdrop-filter: blur(12px);
+            border: 1px solid #D7D1C0;
+            box-shadow: 0 24px 55px -20px rgba(30, 32, 25, 0.18), 0 4px 16px -4px rgba(67, 80, 42, 0.08);
+        }
+
+        .floating-header {
+            background: rgba(247, 245, 238, 0.92);
+            backdrop-filter: blur(14px);
+            border: 1px solid rgba(200, 193, 174, 0.85);
+            box-shadow: 0 10px 30px -12px rgba(30, 32, 25, 0.12);
+        }
+
+        .nav-link {
+            position: relative;
+            padding-bottom: 2px;
+        }
+        .nav-link::after {
+            content: '';
+            position: absolute;
+            left: 0;
+            bottom: -4px;
+            width: 0;
+            height: 2px;
+            background-color: var(--olive);
+            transition: width 0.25s ease;
+            border-radius: 999px;
+        }
+        .nav-link:hover::after {
+            width: 100%;
+        }
+
+        .tab-btn {
+            background-color: #FFFFFF;
+            color: #5D6153;
+            border: 1px solid #DDD8C9;
+            transition: all 0.22s ease;
+        }
+        .tab-btn:hover {
+            border-color: #43502A;
+            color: #1E2019;
+        }
+        .tab-btn.active {
+            background-color: #43502A !important;
+            color: #FFFFFF !important;
+            border-color: #43502A !important;
+            box-shadow: 0 6px 18px -6px rgba(67, 80, 42, 0.45);
+        }
+
+        /* Crisp white CAD paper framing for fabrication drawing screenshots */
+        .dwg-frame {
+            background-color: #FFFFFF;
+            border-bottom: 1px solid #E8E4D8;
+        }
+        .dwg-frame img {
+            object-fit: contain;
+            background-color: #FFFFFF;
+        }
+
+        /* Soft organic sage curve accents in section corners (concept mood only) */
+        .sage-arc {
+            background: radial-gradient(circle at 100% 100%, rgba(107, 123, 73, 0.14) 0%, rgba(107, 123, 73, 0.05) 42%, transparent 72%);
+        }
+
+        /* Lightbox Zoom State */
+        #lightbox-img.is-zoomed {
+            max-height: none;
+            max-width: none;
+            width: 185%;
+            cursor: zoom-out;
+        }
+        #lightbox-img {
+            cursor: zoom-in;
+            transition: transform 0.2s ease;
+        }
+
+        /* Subtle clean scrollbar */
+        ::-webkit-scrollbar {
+            width: 9px;
+            height: 9px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #EFECE2;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #B8B29F;
+            border-radius: 999px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #43502A;
+        }
+    </style>
+</head>
+<body class="drafting-grid selection:bg-theme-olive selection:text-white min-h-screen antialiased">
+
+    <!-- Floating Pill Navigation Header -->
+    <header class="fixed top-3 left-0 right-0 z-50 px-3 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto floating-header rounded-2xl lg:rounded-full px-4 sm:px-6 h-[72px] flex items-center justify-between gap-4">
+            <!-- Brand / Logo -->
+            <a href="#home" class="flex items-center gap-3 group min-w-0">
+                <div class="w-11 h-11 rounded-full overflow-hidden border-2 border-theme-olive/40 group-hover:border-theme-olive transition shrink-0 bg-theme-cream shadow-sm">
+                    <img src="assets/shafeek_face_ultra.png" alt="Shafeek Maliyekkal" class="w-full h-full object-cover">
+                </div>
+                <div class="min-w-0">
+                    <span class="font-heading font-extrabold text-sm sm:text-base text-theme-charcoal tracking-tight flex items-center gap-2 truncate">
+                        SHAFEEK MALIYEKKAL
+                        <span class="inline-block w-2 h-2 rounded-full bg-theme-sage shrink-0"></span>
+                    </span>
+                    <span class="block text-[10px] sm:text-[11px] font-semibold text-theme-olive tracking-wider uppercase whitespace-nowrap">
+                        Facade Technical Engineer
+                    </span>
+                </div>
+            </a>
+
+            <!-- Desktop Nav Links -->
+            <nav class="hidden xl:flex items-center gap-5 text-xs font-semibold text-theme-muted tracking-wide whitespace-nowrap">
+                <a href="#projects" class="nav-link hover:text-theme-charcoal transition">Landmarks</a>
+                <a href="#fabrication-dwgs" class="nav-link hover:text-theme-charcoal transition text-theme-olive font-bold">Fabrication DWG</a>
+                <a href="#gallery" class="nav-link hover:text-theme-charcoal transition">Gallery</a>
+                <a href="#drive-vault" class="nav-link hover:text-theme-charcoal transition flex items-center gap-1.5">
+                    <i class="fa-brands fa-google-drive text-theme-bronze"></i> Drive Vault
+                </a>
+                <a href="#expertise" class="nav-link hover:text-theme-charcoal transition">Competencies</a>
+                <a href="#experience" class="nav-link hover:text-theme-charcoal transition">Experience</a>
+                <a href="#contact" class="nav-link hover:text-theme-charcoal transition">Contact</a>
+            </nav>
+
+            <!-- Action CTAs -->
+            <div class="hidden sm:flex items-center gap-2.5 shrink-0">
+                <a href="https://drive.google.com/drive/folders/1gdchyxZ_yVtRHozY6W4M5m_vpaXSCDhz?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-3.5 py-2 rounded-full bg-white hover:bg-theme-oliveTint border border-theme-border text-theme-charcoal text-xs font-semibold flex items-center gap-1.5 transition" title="Google Drive Projects Folder">
+                    <i class="fa-brands fa-google-drive text-theme-bronze"></i>
+                    <span>Drive</span>
+                </a>
+                <a href="assets/Shafeekmaliyekkal_Cv_2026.pdf" target="_blank" download class="px-4 py-2 rounded-full bg-theme-olive hover:bg-theme-oliveDark text-white text-xs font-bold transition flex items-center gap-2 shadow-sm">
+                    <i class="fa-solid fa-file-arrow-down text-[11px]"></i>
+                    <span>Download CV</span>
+                </a>
+                <a href="https://wa.me/919526465619" target="_blank" rel="noopener noreferrer" class="w-9 h-9 rounded-full bg-white hover:bg-theme-oliveTint border border-theme-border text-theme-olive flex items-center justify-center transition" title="WhatsApp Me" aria-label="WhatsApp Me">
+                    <i class="fa-brands fa-whatsapp text-base"></i>
+                </a>
+            </div>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="mobile-menu-btn" type="button" class="xl:hidden text-theme-charcoal text-xl p-2 rounded-full hover:bg-theme-cream focus:outline-none" aria-label="Toggle Menu" aria-expanded="false">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu Dropdown -->
+        <div id="mobile-menu" class="hidden xl:hidden max-w-7xl mx-auto mt-2 bg-white/95 backdrop-blur-md border border-theme-border rounded-2xl px-6 py-5 space-y-3 shadow-xl">
+            <a href="#projects" class="block text-theme-muted hover:text-theme-olive font-semibold text-sm transition mobile-link">Landmark Projects (SEVEN KSA, Duhail)</a>
+            <a href="#fabrication-dwgs" class="block text-theme-olive font-bold text-sm transition mobile-link">Al-Esra Fabrication Drawings (14 Sheets)</a>
+            <a href="#gallery" class="block text-theme-muted hover:text-theme-olive font-semibold text-sm transition mobile-link">Technical Works Gallery</a>
+            <a href="#drive-vault" class="block text-theme-bronze font-bold text-sm transition mobile-link flex items-center gap-2">
+                <i class="fa-brands fa-google-drive"></i> Google Drive Projects Vault
+            </a>
+            <a href="#expertise" class="block text-theme-muted hover:text-theme-olive font-semibold text-sm transition mobile-link">Technical Capabilities</a>
+            <a href="#experience" class="block text-theme-muted hover:text-theme-olive font-semibold text-sm transition mobile-link">Career History</a>
+            <a href="#contact" class="block text-theme-muted hover:text-theme-olive font-semibold text-sm transition mobile-link">Contact Information</a>
+            <div class="pt-3 border-t border-theme-border flex flex-col sm:flex-row gap-2.5">
+                <a href="assets/Shafeekmaliyekkal_Cv_2026.pdf" target="_blank" download class="flex-1 py-2.5 rounded-full bg-theme-olive text-center text-white text-xs font-bold flex items-center justify-center gap-2">
+                    <i class="fa-solid fa-file-arrow-down"></i> Download Latest CV (PDF)
+                </a>
+                <a href="https://wa.me/919526465619" target="_blank" rel="noopener noreferrer" class="flex-1 py-2.5 rounded-full bg-white border border-theme-olive text-center text-theme-olive text-xs font-bold flex items-center justify-center gap-2">
+                    <i class="fa-brands fa-whatsapp"></i> Chat on WhatsApp
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative pt-32 pb-20 lg:pt-36 lg:pb-24 overflow-hidden">
+        <!-- Atmospheric Backdrop: Shafeek's own SEVEN Al Ahsa aerial architectural visual softly blended into Warm Ivory -->
+        <div class="absolute inset-0 pointer-events-none z-0 overflow-hidden">
+            <img src="assets/al_esra/seven_alahsa_wide.jpg" alt="" aria-hidden="true" class="w-full h-full object-cover object-right opacity-30 lg:opacity-45">
+            <div class="absolute inset-0 bg-gradient-to-r from-[#F7F5EE] via-[#F7F5EE]/88 to-[#F7F5EE]/35"></div>
+            <div class="absolute inset-0 bg-gradient-to-b from-[#F7F5EE]/70 via-transparent to-[#F7F5EE]"></div>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+
+                <!-- Left Column: Biography & Headline -->
+                <div class="lg:col-span-7 space-y-6">
+                    <!-- Eyebrow Rule -->
+                    <div class="eyebrow-rule">
+                        <span>9+ Years Facade Experience • 5+ Years Building Construction • KSA, Qatar &amp; India</span>
+                    </div>
+
+                    <!-- Main Headline -->
+                    <div class="space-y-1.5">
+                        <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-heading font-extrabold text-theme-charcoal tracking-tight leading-[1.08]">
+                            Senior Facade <span class="text-theme-olive">Draughtsman</span>
+                        </h1>
+                        <h2 class="text-2xl sm:text-3xl lg:text-4xl font-heading font-bold text-theme-muted leading-[1.18]">
+                            Facade Technical Engineer
+                        </h2>
+                    </div>
+
+                    <p class="text-theme-muted text-base sm:text-lg leading-relaxed max-w-2xl">
+                        Building envelope specialist delivering
+                        <strong class="text-theme-charcoal">Curtain Wall Systems (Stick &amp; Unitized)</strong>,
+                        <strong class="text-theme-olive">SEVEN Entertainment Ventures KSA</strong>,
+                        <strong class="text-theme-charcoal">Sulaiman Habib Feature Wall</strong>,
+                        <strong class="text-theme-charcoal">Duhail Commercial Projects Qatar</strong>,
+                        <strong class="text-theme-charcoal">Al Kawary Tower</strong>, structural glazing, skylights, ACP cladding, and production-ready shop &amp; fabrication drawings with plant-level cutting lists and MTOs.
+                    </p>
+
+                    <!-- Location Status Strip -->
+                    <div class="p-4 rounded-2xl bg-white/85 backdrop-blur-sm border border-theme-border flex items-start gap-3.5 text-xs sm:text-sm text-theme-muted shadow-sm max-w-2xl">
+                        <span class="w-8 h-8 rounded-full bg-theme-oliveTint text-theme-olive flex items-center justify-center shrink-0 mt-0.5">
+                            <i class="fa-solid fa-location-dot"></i>
+                        </span>
+                        <div>
+                            <span class="text-theme-charcoal font-bold">Current Base &amp; Site Engagements:</span>
+                            Operating from Kerala, India (Managing Engineering Back-Office &amp; Remote Coordination) with frequent site office engagements across Saudi Arabia (recently at SEVEN Al Ahsa Site Office) &amp; Qatar. Available for GCC onsite &amp; hybrid assignments.
+                        </div>
+                    </div>
+
+                    <!-- Primary Action Pill Buttons -->
+                    <div class="flex flex-wrap gap-3.5 pt-1">
+                        <a href="#projects" class="px-6 py-3.5 rounded-full bg-theme-olive hover:bg-theme-oliveDark text-white font-bold text-sm shadow-md shadow-theme-olive/20 transition flex items-center gap-2.5">
+                            <span>Explore Projects</span>
+                            <i class="fa-solid fa-chevron-right text-[11px]"></i>
+                        </a>
+
+                        <a href="#fabrication-dwgs" class="px-6 py-3.5 rounded-full bg-white/90 hover:bg-theme-oliveTint border border-theme-olive text-theme-olive font-bold text-sm transition flex items-center gap-2 shadow-sm">
+                            <i class="fa-solid fa-drafting-compass"></i>
+                            <span>Fabrication DWGs</span>
+                        </a>
+
+                        <a href="assets/Shafeekmaliyekkal_Cv_2026.pdf" target="_blank" download class="px-6 py-3.5 rounded-full bg-transparent hover:bg-white border border-theme-borderStrong text-theme-charcoal font-bold text-sm transition flex items-center gap-2">
+                            <i class="fa-solid fa-file-arrow-down text-theme-olive"></i>
+                            <span>Download CV</span>
+                        </a>
+                    </div>
+
+                    <!-- Quick Contact Strip -->
+                    <div class="flex flex-wrap items-center gap-y-2 gap-x-6 text-xs text-theme-muted pt-1 font-medium">
+                        <a href="tel:+918606771158" class="flex items-center gap-1.5 text-theme-charcoal hover:text-theme-olive transition">
+                            <i class="fa-solid fa-phone text-theme-olive"></i> +91 8606771158
+                        </a>
+                        <a href="mailto:shafeekmaliyekkalpgdi@gmail.com" class="flex items-center gap-1.5 text-theme-charcoal hover:text-theme-olive transition">
+                            <i class="fa-solid fa-envelope text-theme-olive"></i> shafeekmaliyekkalpgdi@gmail.com
+                        </a>
+                        <a href="https://www.linkedin.com/in/shafeek-maliyekkal-728000179" target="_blank" rel="noopener noreferrer" class="flex items-center gap-1.5 text-theme-olive hover:underline font-semibold">
+                            <i class="fa-brands fa-linkedin text-sm"></i> LinkedIn Profile
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Column: Architectural Profile Card -->
+                <div class="lg:col-span-5 flex justify-center lg:justify-end">
+                    <div class="w-full max-w-md hero-profile-card rounded-3xl p-6 sm:p-7 space-y-6">
+
+                        <!-- Top Profile Header -->
+                        <div class="flex items-center gap-4">
+                            <div class="w-20 h-20 sm:w-24 sm:h-24 rounded-2xl overflow-hidden border-2 border-theme-olive/35 shadow-sm shrink-0 bg-theme-cream">
+                                <img src="assets/shafeek_face_ultra.png" alt="Shafeek Maliyekkal" class="w-full h-full object-cover">
+                            </div>
+                            <div class="space-y-1 min-w-0">
+                                <h3 class="font-heading font-extrabold text-xl sm:text-2xl text-theme-charcoal leading-tight">Shafeek Maliyekkal</h3>
+                                <p class="text-xs text-theme-olive font-bold leading-snug">Senior Facade Draughtsman / Facade Technical Engineer</p>
+                                <div class="text-[11px] text-theme-muted flex items-center gap-1.5 pt-0.5">
+                                    <i class="fa-solid fa-building text-theme-sage"></i>
+                                    <span>Al-Esra Aluminum (KSA)</span>
+                                </div>
+                                <div class="text-[11px] text-theme-muted flex items-center gap-1.5">
+                                    <i class="fa-solid fa-briefcase text-theme-sage"></i>
+                                    <span>Ex-Alumart Trading (Qatar - 7+ Yrs)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- 4 Key Hero Metric Boxes -->
+                        <div class="grid grid-cols-2 gap-3">
+                            <div class="p-4 rounded-2xl bg-theme-ivory border border-theme-border space-y-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="block text-xl sm:text-2xl font-extrabold text-theme-charcoal font-heading leading-tight">9+ <span class="text-theme-olive">Facade</span></span>
+                                    <i class="fa-solid fa-briefcase text-theme-olive text-sm"></i>
+                                </div>
+                                <span class="text-[11px] font-semibold text-theme-muted uppercase tracking-wider block">5+ Yrs Building Construction</span>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-theme-olive text-white border border-theme-olive space-y-1 shadow-sm">
+                                <div class="flex items-center justify-between">
+                                    <span class="block text-xl sm:text-2xl font-extrabold font-heading">SEVEN</span>
+                                    <i class="fa-solid fa-city text-theme-oliveTint text-sm"></i>
+                                </div>
+                                <span class="text-[11px] font-semibold text-theme-oliveTint uppercase tracking-wider block">Enventure Projects KSA</span>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-theme-ivory border border-theme-border space-y-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="block text-2xl sm:text-3xl font-extrabold text-theme-bronze font-heading">100+</span>
+                                    <i class="fa-solid fa-building-circle-check text-theme-bronze text-sm"></i>
+                                </div>
+                                <span class="text-[11px] font-semibold text-theme-muted uppercase tracking-wider block">Projects Handled</span>
+                            </div>
+
+                            <div class="p-4 rounded-2xl bg-theme-oliveTint border border-theme-sage/30 space-y-1">
+                                <div class="flex items-center justify-between">
+                                    <span class="block text-xl sm:text-2xl font-extrabold text-theme-olive font-heading">Duhail</span>
+                                    <i class="fa-solid fa-layer-group text-theme-olive text-sm"></i>
+                                </div>
+                                <span class="text-[11px] font-bold text-theme-charcoal uppercase tracking-wider block">Projects Qatar</span>
+                            </div>
+                        </div>
+
+                        <!-- Direct Downloads -->
+                        <div class="space-y-2.5 pt-3 border-t border-theme-border">
+                            <a href="assets/Shafeekmaliyekkal_Cv_2026.pdf" target="_blank" download class="w-full py-2.5 px-4 rounded-xl bg-theme-ivory hover:bg-theme-oliveTint text-theme-charcoal text-xs font-bold flex items-center justify-between transition border border-theme-border">
+                                <span class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-file-pdf text-rose-700 text-sm"></i>
+                                    <span>Shafeekmaliyekkal_Cv 2026.pdf</span>
+                                </span>
+                                <i class="fa-solid fa-download text-theme-olive"></i>
+                            </a>
+                            <a href="assets/Shafeekmaliyekkal_Portfolio_24.pdf" target="_blank" download class="w-full py-2.5 px-4 rounded-xl bg-theme-ivory hover:bg-theme-oliveTint text-theme-charcoal text-xs font-bold flex items-center justify-between transition border border-theme-border">
+                                <span class="flex items-center gap-2.5">
+                                    <i class="fa-solid fa-book-open text-theme-bronze text-sm"></i>
+                                    <span>Shafeekmaliyekkal Portfolio (49 Pages)</span>
+                                </span>
+                                <i class="fa-solid fa-download text-theme-olive"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Floating Architectural Key Metrics Bar -->
+    <section class="relative z-20 -mt-6 px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto bg-white rounded-3xl border border-theme-border shadow-[0_14px_40px_-16px_rgba(30,32,25,0.12)] px-6 py-7">
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-6 text-center divide-x-0 md:divide-x divide-theme-border">
+                <div class="space-y-1">
+                    <p class="text-xl sm:text-2xl font-extrabold font-heading text-theme-charcoal">9+ Yrs Facade</p>
+                    <p class="text-[11px] text-theme-muted uppercase font-bold tracking-wider">+ 5+ Yrs Building Construction</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-2xl sm:text-3xl font-extrabold font-heading text-theme-olive">SEVEN KSA</p>
+                    <p class="text-[11px] text-theme-muted uppercase font-bold tracking-wider">Madinah, Yanbu, Tabuk &amp; Al Ahsa</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-2xl sm:text-3xl font-extrabold font-heading text-theme-bronze">100+ Projects</p>
+                    <p class="text-[11px] text-theme-muted uppercase font-bold tracking-wider">GCC &amp; India Landmarks Handled</p>
+                </div>
+                <div class="space-y-1">
+                    <p class="text-2xl sm:text-3xl font-extrabold font-heading text-theme-sage">Duhail Qatar</p>
+                    <p class="text-[11px] text-theme-muted uppercase font-bold tracking-wider">Commercial Complexes &amp; Towers</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Google Drive Storage Vault Section -->
+    <section id="drive-vault" class="py-16 lg:py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="rounded-3xl p-8 sm:p-12 card-arch">
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+
+                    <div class="lg:col-span-7 space-y-4">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-theme-oliveTint border border-theme-sage/30 text-xs font-bold text-theme-olive">
+                            <i class="fa-brands fa-google-drive text-theme-bronze"></i>
+                            <span>Cloud Storage &amp; Project Files</span>
+                        </div>
+                        <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                            Central Google Drive <span class="text-theme-olive">Projects</span> Archive
+                        </h2>
+                        <p class="text-theme-muted text-sm sm:text-base leading-relaxed">
+                            For project consultants, main contractors, and technical managers who require complete drawing packages, AutoCAD .DWG files, fabrication sheets, and submittals, all engineering assets are organized in my live Google Drive repository:
+                        </p>
+
+                        <!-- Folder Path Badge -->
+                        <div class="p-3.5 rounded-xl bg-theme-ivory border border-theme-border flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm font-mono text-theme-charcoal">
+                            <span class="flex items-center gap-2 font-semibold break-all">
+                                <i class="fa-brands fa-google-drive text-theme-bronze text-base shrink-0"></i>
+                                <span>My Drive &gt; Shafeekmaliyekkal_portfolio &gt; <strong class="text-theme-olive">Projects</strong></span>
+                            </span>
+                            <span class="text-[11px] px-2.5 py-0.5 rounded-full bg-theme-oliveTint text-theme-olive font-sans font-bold shrink-0">Updated Live</span>
+                        </div>
+
+                        <div class="pt-2 flex flex-wrap gap-3">
+                            <a href="https://drive.google.com/drive/folders/1gdchyxZ_yVtRHozY6W4M5m_vpaXSCDhz?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 px-6 py-3.5 rounded-full bg-theme-olive hover:bg-theme-oliveDark text-white font-bold text-sm shadow-sm transition">
+                                <i class="fa-brands fa-google-drive text-amber-200 text-base"></i>
+                                <span>Open Google Drive Projects Folder</span>
+                                <i class="fa-solid fa-arrow-up-right-from-square text-xs"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <!-- Drive Repository Preview Card -->
+                    <div class="lg:col-span-5">
+                        <div class="p-6 rounded-2xl bg-theme-ivory border border-theme-border space-y-4">
+                            <div class="flex items-center justify-between border-b border-theme-border pb-3">
+                                <div class="flex items-center gap-2 text-xs font-bold text-theme-charcoal">
+                                    <i class="fa-brands fa-google-drive text-theme-bronze text-base"></i>
+                                    <span>Shafeekmaliyekkal_portfolio</span>
+                                </div>
+                                <span class="text-[11px] text-theme-muted bg-white border border-theme-border px-2.5 py-0.5 rounded-full font-medium">Owner: me</span>
+                            </div>
+
+                            <a href="https://drive.google.com/drive/folders/1gdchyxZ_yVtRHozY6W4M5m_vpaXSCDhz?usp=drive_link" target="_blank" rel="noopener noreferrer" class="flex items-center justify-between p-4 rounded-xl bg-white hover:bg-theme-oliveTint/60 border border-theme-border hover:border-theme-olive/50 transition group">
+                                <div class="flex items-center gap-3">
+                                    <div class="w-11 h-11 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-lg group-hover:scale-105 transition shrink-0">
+                                        <i class="fa-solid fa-folder"></i>
+                                    </div>
+                                    <div>
+                                        <h4 class="text-sm font-bold text-theme-charcoal group-hover:text-theme-olive transition">Projects</h4>
+                                        <p class="text-xs text-theme-muted">Complete CAD drawings, PDFs, and submittals</p>
+                                    </div>
+                                </div>
+                                <i class="fa-solid fa-chevron-right text-xs text-theme-muted group-hover:text-theme-olive transition"></i>
+                            </a>
+
+                            <p class="text-[11px] text-theme-muted italic">
+                                *Public read permissions configured for project review, consultants, and hiring teams.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Landmark Projects Showcase -->
+    <section id="projects" class="py-20 section-alt border-y border-theme-border relative sage-arc">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+                <span class="eyebrow-rule justify-center">Iconic GCC Achievements</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                    Landmark Mega Projects <span class="text-theme-olive">Handled</span>
+                </h2>
+                <p class="text-theme-muted text-sm sm:text-base">
+                    Leading building envelope documentation, stick &amp; unitized curtain walls, decorative fin frames, and complex site coordination.
+                </p>
+            </div>
+
+            <div class="space-y-10">
+
+                <!-- Landmark 1: SEVEN Entertainment Ventures KSA (Al-Esra Aluminum) -->
+                <div class="rounded-3xl p-6 sm:p-10 card-cream space-y-8">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-7 space-y-4">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-3 py-1 rounded-full bg-theme-olive text-white text-xs font-bold">
+                                    Active Landmark Project
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-theme-border text-theme-olive text-xs font-semibold">
+                                    Kingdom of Saudi Arabia (KSA)
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-theme-oliveTint text-theme-charcoal text-xs font-semibold">
+                                    Al-Esra Aluminum
+                                </span>
+                            </div>
+
+                            <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-theme-charcoal">
+                                SEVEN Entertainment Ventures (KSA)
+                            </h3>
+
+                            <p class="text-theme-muted text-sm sm:text-base leading-relaxed">
+                                Spearheading comprehensive technical shop drawings, fabrication cutting lists, and engineering coordination for Saudi Arabia's premier entertainment ventures across four major destinations:
+                                <strong class="text-theme-charcoal">Madinah, Yanbu, Tabuk, and Al Ahsa</strong>.
+                                Handling stick curtain wall systems, architectural coping, decorative fin frames, anchor bracket connections, Black Box envelopes, and resolving critical structural clashes directly with consultants.
+                            </p>
+
+                            <!-- Destination Sub-cards -->
+                            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 pt-2 text-xs">
+                                <div class="p-3.5 rounded-xl bg-white border border-theme-border">
+                                    <span class="text-theme-olive font-bold block text-sm">Madinah</span>
+                                    <span class="text-theme-muted font-medium">Stick CW, Wellness Coping &amp; Parking</span>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-white border border-theme-border">
+                                    <span class="text-theme-olive font-bold block text-sm">Yanbu</span>
+                                    <span class="text-theme-muted font-medium">B7 Fin Frames, Waterfront &amp; Canopies</span>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-white border border-theme-border">
+                                    <span class="text-theme-olive font-bold block text-sm">Tabuk</span>
+                                    <span class="text-theme-muted font-medium">Anchor Brackets &amp; Envelopes</span>
+                                </div>
+                                <div class="p-3.5 rounded-xl bg-theme-oliveTint border border-theme-sage/35">
+                                    <span class="text-theme-olive font-bold block text-sm">Al Ahsa</span>
+                                    <span class="text-theme-charcoal font-medium">Site Office &amp; Black Box CW</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Main Highlight Photos: Yanbu Aerial + Al Ahsa Masterplan Render -->
+                        <div class="lg:col-span-5 space-y-3">
+                            <button type="button" class="lightbox-trigger w-full text-left rounded-2xl overflow-hidden border border-theme-border aspect-[16/10] relative group cursor-pointer shadow-sm block" data-src="assets/al_esra/seven_alahsa_wide.jpg" data-caption="SEVEN Al Ahsa — Entertainment Destination Master Aerial Render">
+                                <img src="assets/al_esra/seven_alahsa_wide.jpg" alt="SEVEN Al Ahsa Aerial Visualization" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#1E2019]/80 via-transparent to-transparent flex items-end p-4">
+                                    <span class="text-xs font-bold text-white flex items-center gap-2">
+                                        <i class="fa-solid fa-panorama text-amber-200"></i> SEVEN Al Ahsa Destination (Master Aerial)
+                                    </span>
+                                </div>
+                            </button>
+                            <button type="button" class="lightbox-trigger w-full text-left rounded-2xl overflow-hidden border border-theme-border aspect-[21/9] relative group cursor-pointer shadow-sm block" data-src="assets/al_esra/seven_yanbu_aerial.jpg" data-caption="SEVEN Yanbu — Aerial Waterfront Destination View">
+                                <img src="assets/al_esra/seven_yanbu_aerial.jpg" alt="SEVEN Yanbu Aerial Drone" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <div class="absolute inset-0 bg-gradient-to-t from-[#1E2019]/80 via-transparent to-transparent flex items-end p-3.5">
+                                    <span class="text-xs font-bold text-white flex items-center gap-2">
+                                        <i class="fa-solid fa-drone text-theme-oliveTint"></i> SEVEN Yanbu Waterfront Destination (Drone View)
+                                    </span>
+                                </div>
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Site Execution Photography Strip -->
+                    <div class="border-t border-theme-border pt-6">
+                        <h4 class="text-xs font-bold uppercase tracking-widest text-theme-olive mb-4">
+                            SEVEN Site Execution &amp; Installation Photographs
+                        </h4>
+                        <div class="grid grid-cols-2 sm:grid-cols-4 gap-4">
+                            <button type="button" class="lightbox-trigger rounded-xl overflow-hidden border border-theme-border aspect-square relative group cursor-pointer bg-white block" data-src="assets/al_esra/seven_yanbu_fins.jpg" data-caption="SEVEN Yanbu — Crane Installation of Decorative Vertical Fin Frames">
+                                <img src="assets/al_esra/seven_yanbu_fins.jpg" alt="Yanbu Fin Installation" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <span class="absolute bottom-2 left-2 right-2 px-2.5 py-1 rounded-lg bg-[#1E2019]/80 text-[11px] font-semibold text-white truncate">Yanbu Fin Erection</span>
+                            </button>
+
+                            <button type="button" class="lightbox-trigger rounded-xl overflow-hidden border border-theme-border aspect-square relative group cursor-pointer bg-white block" data-src="assets/al_esra/seven_yanbu_rotunda.jpg" data-caption="SEVEN Yanbu — Internal Glazed Rotunda &amp; Steel Roof Truss">
+                                <img src="assets/al_esra/seven_yanbu_rotunda.jpg" alt="Yanbu Glazed Rotunda" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <span class="absolute bottom-2 left-2 right-2 px-2.5 py-1 rounded-lg bg-[#1E2019]/80 text-[11px] font-semibold text-white truncate">Glazed Rotunda</span>
+                            </button>
+
+                            <button type="button" class="lightbox-trigger rounded-xl overflow-hidden border border-theme-border aspect-square relative group cursor-pointer bg-white block" data-src="assets/al_esra/seven_madina_facade.jpg" data-caption="SEVEN Madinah — Complex Parking &amp; Organic Screen Facade">
+                                <img src="assets/al_esra/seven_madina_facade.jpg" alt="Madinah Complex" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <span class="absolute bottom-2 left-2 right-2 px-2.5 py-1 rounded-lg bg-[#1E2019]/80 text-[11px] font-semibold text-white truncate">Madinah Facade</span>
+                            </button>
+
+                            <button type="button" class="lightbox-trigger rounded-xl overflow-hidden border border-theme-border aspect-square relative group cursor-pointer bg-white block" data-src="assets/al_esra/seven_alahsa_site.jpg" data-caption="SEVEN Al Ahsa — Tower Crane &amp; Night Envelope Construction">
+                                <img src="assets/al_esra/seven_alahsa_site.jpg" alt="Al Ahsa Site" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                <span class="absolute bottom-2 left-2 right-2 px-2.5 py-1 rounded-lg bg-[#1E2019]/80 text-[11px] font-semibold text-white truncate">Al Ahsa Site Work</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Landmark 2: Duhail Commercial Projects Qatar -->
+                <div class="rounded-3xl p-6 sm:p-10 card-cream">
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                        <div class="lg:col-span-5 order-2 lg:order-1">
+                            <div class="grid grid-cols-2 gap-3">
+                                <button type="button" class="lightbox-trigger rounded-xl overflow-hidden border border-theme-border aspect-video relative cursor-pointer group bg-white block" data-src="assets/portfolio_imgs/img_006.jpg" data-caption="Duhail Building — Under Construction Envelope (3B+G+2)">
+                                    <img src="assets/portfolio_imgs/img_006.jpg" alt="Duhail Site Photo" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <span class="absolute bottom-1.5 left-1.5 px-2 py-0.5 rounded bg-[#1E2019]/80 text-[10px] font-semibold text-white">Site Photos</span>
+                                </button>
+                                <button type="button" class="lightbox-trigger rounded-xl overflow-hidden border border-theme-border aspect-video relative cursor-pointer group bg-white block" data-src="assets/portfolio_imgs/img_010.jpg" data-caption="Duhail Building — 3D Lumion &amp; SketchUp Model">
+                                    <img src="assets/portfolio_imgs/img_010.jpg" alt="Duhail 3D Model" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <span class="absolute bottom-1.5 left-1.5 px-2 py-0.5 rounded bg-[#1E2019]/80 text-[10px] font-semibold text-white">3D Model</span>
+                                </button>
+                                <button type="button" class="lightbox-trigger col-span-2 rounded-xl overflow-hidden border border-theme-border aspect-[21/9] relative cursor-pointer group bg-white block" data-src="assets/portfolio_imgs/img_007.jpg" data-caption="Duhail Building — Detailed Front, Left, Right &amp; Rear Elevations">
+                                    <img src="assets/portfolio_imgs/img_007.jpg" alt="Duhail Shop Drawings" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                                    <span class="absolute bottom-1.5 left-1.5 px-2.5 py-0.5 rounded bg-[#1E2019]/80 text-[10px] font-semibold text-white">AutoCAD Shop Drawing Package</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <div class="lg:col-span-7 space-y-4 order-1 lg:order-2">
+                            <div class="flex flex-wrap items-center gap-2">
+                                <span class="px-3 py-1 rounded-full bg-theme-oliveTint text-theme-olive border border-theme-sage/35 text-xs font-bold">
+                                    Completed Qatar Landmark
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-theme-border text-theme-muted text-xs font-semibold">
+                                    Doha, Qatar
+                                </span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-theme-border text-theme-charcoal text-xs font-semibold">
+                                    Main Contractor: Qatari Infrastructure
+                                </span>
+                            </div>
+                            <h3 class="text-2xl sm:text-3xl font-heading font-extrabold text-theme-charcoal">
+                                Duhail Projects Qatar (3B + G + 2)
+                            </h3>
+                            <p class="text-theme-muted text-sm sm:text-base leading-relaxed">
+                                Complete architectural and fabrication shop drawing packages for the major Duhail commercial building complex.
+                                Scope covered ACP cladding, spider glass partitions, zigzag glass partitions, aluminum curtain wall mullions/transoms, and structural steel stair handrails.
+                            </p>
+                            <div class="flex flex-wrap gap-2 text-xs text-theme-charcoal pt-1">
+                                <span class="px-3 py-1 rounded-full bg-white border border-theme-border font-medium">ACP Cladding Substructure</span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-theme-border font-medium">Zig-Zag Spider Glass</span>
+                                <span class="px-3 py-1 rounded-full bg-white border border-theme-border font-medium">Aluminum Curtain Wall</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Landmark 3: Al Kawary Hotel Tower & MOI Complexes -->
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="rounded-3xl p-6 sm:p-7 card-cream space-y-4">
+                        <button type="button" class="lightbox-trigger w-full rounded-2xl overflow-hidden aspect-video relative group cursor-pointer border border-theme-border block bg-white" data-src="assets/portfolio_imgs/img_014.jpg" data-caption="Al Kawary Hotel Tower (3B+G+M+10T) — Doha, Qatar">
+                            <img src="assets/al_kawary_tower_clean.jpg" alt="Al Kawary Tower" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[11px] font-bold shadow-sm">Doha, Qatar</span>
+                        </button>
+                        <h4 class="text-xl font-heading font-extrabold text-theme-charcoal">Al Kawary Hotel Tower (10 Storeys)</h4>
+                        <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                            Facade engineering, unitized and stick curtain wall detailing, canopy structures, and architectural elevation packages with SAK &amp; Al Jaseera Consulting.
+                        </p>
+                    </div>
+
+                    <div class="rounded-3xl p-6 sm:p-7 card-cream space-y-4">
+                        <button type="button" class="lightbox-trigger w-full rounded-2xl overflow-hidden aspect-video relative group cursor-pointer border border-theme-border block bg-white" data-src="assets/portfolio_imgs/img_011.jpg" data-caption="Ministry of Interior (MOI) Headquarters Annex">
+                            <img src="assets/portfolio_imgs/img_011.jpg" alt="MOI Building" class="w-full h-full object-cover group-hover:scale-105 transition duration-500">
+                            <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[11px] font-bold shadow-sm">Bojamhoor Contract</span>
+                        </button>
+                        <h4 class="text-xl font-heading font-extrabold text-theme-charcoal">Ministry of Interior (MOI) Complexes</h4>
+                        <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                            Exterior envelope packages including curtain walls, commercial fenestrations, aluminum louvers, and ACP cladding systems across Qatar security headquarters.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- NEW Dedicated Section: Al-Esra Aluminum — Fabrication Drawings Showcase (14 Real CAD Sheets) -->
+    <section id="fabrication-dwgs" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="space-y-6 mb-10">
+                <div class="space-y-3 max-w-3xl">
+                    <span class="eyebrow-rule">Al-Esra Aluminum • Production Sheets</span>
+                    <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                        Fabrication <span class="text-theme-olive">Drawing Packages</span>
+                    </h2>
+                    <p class="text-theme-muted text-sm sm:text-base leading-relaxed">
+                        Actual factory-ready AutoCAD fabrication sheets prepared by <strong class="text-theme-charcoal">SKM (Shafeek Maliyekkal)</strong> — covering unfolded aluminum cladding panels, stiffener tube assemblies, curved canopy fins, and parapet coping modules. Click any sheet to inspect full dimensions and zoom.
+                    </p>
+                </div>
+
+                <!-- Package Filter Pills -->
+                <div class="flex flex-wrap gap-2.5" id="fab-filters">
+                    <button type="button" class="tab-btn active px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap" data-fab-filter="all">All Sheets (14)</button>
+                    <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap" data-fab-filter="sulaiman-habib">Sulaiman Habib (8)</button>
+                    <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap" data-fab-filter="yanbu-b7">SEVEN Yanbu B7 (3)</button>
+                    <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold whitespace-nowrap" data-fab-filter="madinah-wellness">SEVEN Madinah (3)</button>
+                </div>
+            </div>
+
+            <!-- 14 Fabrication Drawings Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-5" id="fab-grid">
+
+                <!-- Sulaiman Habib 1 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133505.png" data-caption="Sulaiman Habib (Ref 8353) — Feature Wall Fixation Drawing &amp; Key Plan | Sheet 01 | 3mm Alu. Sheet &amp; 40x40x3 / 40x20x3 Tubes | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133505.png" alt="Sulaiman Habib Feature Wall Fixation Drawing Key Plan" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">SH • SHT 01</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Ref 8353</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Feature Wall Fixation &amp; Key Plan</h4>
+                        <p class="text-[11px] text-theme-muted">Surrounded cladding, Top View, Sections A &amp; B, 12980×5980mm.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 2 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133543.png" data-caption="Sulaiman Habib (Ref 8353) — Feature Wall Frame 01 Substructure | Sheet 02 | 40x40x3mm Aluminum Tubes | 12850mm Span | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133543.png" alt="Sulaiman Habib Frame 01 Substructure" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">SH • SHT 02</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Ref 8353</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Frame 01 Substructure Detail</h4>
+                        <p class="text-[11px] text-theme-muted">40×40×3mm aluminum tube grid, Top View &amp; Section-Y.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 3 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133651.png" data-caption="Sulaiman Habib (Ref 8353) — Panel 01 Isometric Assembly | Sheet 11 | 3mm Thick Aluminum Sheet Panels S1–S7 | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133651.png" alt="Sulaiman Habib Panel 01 Isometric Assembly" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">SH • SHT 11</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Ref 8353</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Panel 01 Isometric Assembly</h4>
+                        <p class="text-[11px] text-theme-muted">3mm aluminum sheet panelization tagging S1–S7 with sections.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 4 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133711.png" data-caption="Sulaiman Habib (Ref 8353) — Alu. Sheet S1 Unfolded Fabrication | Sheet 12 | ST-01 Stiffener 25x25x3mm Alu. Tube | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133711.png" alt="Sulaiman Habib Aluminum Sheet S1 Unfolded" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">SH • SHT 12</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Precast</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Alu. Sheet S1 Unfolded View</h4>
+                        <p class="text-[11px] text-theme-muted">Bend geometry, Sections A/B &amp; ST-01 25×25×3mm stiffeners.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 5 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133755.png" data-caption="Sulaiman Habib (Ref 8353) — Alu. Sheet S3 Unfolded Fabrication | Sheet 14 | 2823x1430mm Overall Sheet | ST-03 Stiffeners | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133755.png" alt="Sulaiman Habib Aluminum Sheet S3 Unfolded" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">SH • SHT 14</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Ref 8353</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Alu. Sheet S3 Unfolded Sheet</h4>
+                        <p class="text-[11px] text-theme-muted">2823×1430mm blank layout, ST-03 stiffeners &amp; angle fixing.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 6 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133940.png" data-caption="Sulaiman Habib (Ref 8353) — Feature Wall Type-1 Outside Elevation Key Plan | Sheet 01 | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20133940.png" alt="Sulaiman Habib Feature Wall Type-1 Key Plan" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">TYPE-1 • 01</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Type-1</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Feature Wall Type-1 Key Plan</h4>
+                        <p class="text-[11px] text-theme-muted">Outside elevation zoning for tapered feature facade bays.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 7 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20141018.png" data-caption="Sulaiman Habib (Ref 8353) — Feature Wall Type-1 Exploded Isometric Assembly (2 Units) | Sheet 03 | Frames 01–06 &amp; Panels 01–05 | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20141018.png" alt="Sulaiman Habib Feature Wall Type-1 Exploded Isometric" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">TYPE-1 • 03</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Type-1</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Exploded Isometric (2 Units)</h4>
+                        <p class="text-[11px] text-theme-muted">Full exploded breakdown of Frames 01–06 &amp; Panels 01–05.</p>
+                    </div>
+                </button>
+
+                <!-- Sulaiman Habib 8 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="sulaiman-habib" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20141046.png" data-caption="Sulaiman Habib (Ref 8353) — Feature Wall Type-1 Frame-03 &amp; Frame-05 Cut-Part Details | Sheet 06 | C14–C16 Tubes | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20141046.png" alt="Sulaiman Habib Frame-03 and Frame-05 Fabrication Details" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-olive text-white text-[10px] font-bold">TYPE-1 • 06</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-sage block">Sulaiman Habib • Type-1</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Frame-03 &amp; Frame-05 Cut Details</h4>
+                        <p class="text-[11px] text-theme-muted">Angled tube weldments, C14–C16 callouts &amp; Section C1/E1.</p>
+                    </div>
+                </button>
+
+                <!-- SEVEN Yanbu B7 1 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="yanbu-b7" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20143429.png" data-caption="SEVEN Yanbu — Building B7 Radial Fin Key Plan | FIN-C to FIN-U &amp; Numbered Canopy Fins | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20143429.png" alt="SEVEN Yanbu Building B7 Fin Key Plan" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-bronze text-white text-[10px] font-bold">YANBU • B7</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-bronze block">SEVEN Yanbu • Bldg B7</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Radial Fin Canopy Key Plan</h4>
+                        <p class="text-[11px] text-theme-muted">Elliptical canopy tagging for FIN-C through FIN-U modules.</p>
+                    </div>
+                </button>
+
+                <!-- SEVEN Yanbu B7 2 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="yanbu-b7" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20143759.png" data-caption="SEVEN Yanbu — Building B7 FIN-C Vertical Section &amp; Elevation | Top Fin Sheet Fabrication Drawing | Sheet 01 | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20143759.png" alt="SEVEN Yanbu FIN-C Vertical Section" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-bronze text-white text-[10px] font-bold">FIN-C • 01</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-bronze block">SEVEN Yanbu • Bldg B7</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">FIN-C Top Fin Vertical Section</h4>
+                        <p class="text-[11px] text-theme-muted">4584mm canopy fin elevation, slab interface &amp; schedule.</p>
+                    </div>
+                </button>
+
+                <!-- SEVEN Yanbu B7 3 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="yanbu-b7" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150039.png" data-caption="SEVEN Yanbu — Building B7 FIN-C Cut Lengths &amp; Miter Schedule | Sheet 02 | Frame Profiles C/D &amp; Alu. Tubes A/B | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150039.png" alt="SEVEN Yanbu FIN-C Cut Lengths and Miter Schedule" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-bronze text-white text-[10px] font-bold">FIN-C • 02</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-bronze block">SEVEN Yanbu • Bldg B7</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">FIN-C Cut &amp; Miter Schedule</h4>
+                        <p class="text-[11px] text-theme-muted">Compound miter angles, aluminum tubes A/B &amp; cutting lengths.</p>
+                    </div>
+                </button>
+
+                <!-- SEVEN Madinah Wellness 1 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="madinah-wellness" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150624.png" data-caption="SEVEN Madinah — Wellness Building Parapet Coping Key Plan | JO-8299-CN1-R01 Released Portion | Sheet 01 | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150624.png" alt="SEVEN Madinah Wellness Parapet Coping Key Plan" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-sage text-white text-[10px] font-bold">MADINAH • 01</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-olive block">SEVEN Madinah • Wellness</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Curved Parapet Coping Key Plan</h4>
+                        <p class="text-[11px] text-theme-muted">JO-8299-CN1-R01 released portion, CP-1 to CP-4a zoning.</p>
+                    </div>
+                </button>
+
+                <!-- SEVEN Madinah Wellness 2 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="madinah-wellness" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150653.png" data-caption="SEVEN Madinah — Parapet Coping Fixing Detail Plans | CP-01/01a, CP-02/02a, CP-03/03a &amp; CP-04/04a | Sheet 03 | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150653.png" alt="SEVEN Madinah Parapet Coping Fixing Detail Plans" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-sage text-white text-[10px] font-bold">MADINAH • 03</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-olive block">SEVEN Madinah • Wellness</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">Coping Fixing Detail Plans</h4>
+                        <p class="text-[11px] text-theme-muted">Fixed &amp; loose coping module layouts across CP-01 to CP-04a.</p>
+                    </div>
+                </button>
+
+                <!-- SEVEN Madinah Wellness 3 -->
+                <button type="button" class="fab-item lightbox-trigger text-left card-arch rounded-2xl overflow-hidden group cursor-pointer flex flex-col" data-fab-group="madinah-wellness" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150733.png" data-caption="SEVEN Madinah — CP-03 Fixed (22 Units) &amp; CP-03a Loose (21 Units) | Sheet 06 | 20x40x2mm Alu. Tube | Prepared by SKM">
+                    <div class="dwg-frame aspect-[4/3] w-full p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150733.png" alt="SEVEN Madinah CP-03 Fixed and CP-03a Loose Units" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-2.5 left-2.5 px-2.5 py-0.5 rounded-full bg-theme-sage text-white text-[10px] font-bold">MADINAH • 06</span>
+                    </div>
+                    <div class="p-4 space-y-1 flex-1">
+                        <span class="text-[10px] font-bold uppercase tracking-wider text-theme-olive block">SEVEN Madinah • Wellness</span>
+                        <h4 class="font-heading font-bold text-sm text-theme-charcoal leading-snug">CP-03 &amp; CP-03a Unit Fabrication</h4>
+                        <p class="text-[11px] text-theme-muted">22 fixed &amp; 21 loose welded 20×40×2mm aluminum tube units.</p>
+                    </div>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Comprehensive Filterable Technical Works Gallery -->
+    <section id="gallery" class="py-20 section-alt border-y border-theme-border relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-10 gap-6">
+                <div class="space-y-2.5">
+                    <span class="eyebrow-rule">Drawings, Fabrication &amp; Built Reality</span>
+                    <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                        Technical Works <span class="text-theme-olive">Archive</span>
+                    </h2>
+                    <p class="text-theme-muted text-sm max-w-xl">
+                        Filter through site execution photography, AutoCAD shop drawings, Al-Esra factory fabrication sheets, and 3D architectural visualizations.
+                    </p>
+                </div>
+
+                <a href="https://drive.google.com/drive/folders/1gdchyxZ_yVtRHozY6W4M5m_vpaXSCDhz?usp=drive_link" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-theme-ivory hover:bg-theme-oliveTint border border-theme-border text-theme-charcoal text-xs font-bold transition self-start md:self-auto">
+                    <i class="fa-brands fa-google-drive text-theme-bronze"></i>
+                    <span>Access All Projects on Drive</span>
+                </a>
+            </div>
+
+            <!-- Filter Buttons -->
+            <div class="flex flex-wrap gap-2.5 mb-10" id="gallery-filters">
+                <button type="button" class="tab-btn active px-4 py-2 rounded-full text-xs font-bold" data-filter="all">
+                    All Works
+                </button>
+                <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold" data-filter="seven-ksa">
+                    SEVEN Ventures KSA
+                </button>
+                <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold" data-filter="curtain-wall">
+                    Curtain Wall &amp; Glazing
+                </button>
+                <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold" data-filter="shop-drawings">
+                    AutoCAD Shop Drawings
+                </button>
+                <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold" data-filter="fabrication">
+                    Fabrication &amp; Cutting Sheets
+                </button>
+                <button type="button" class="tab-btn px-4 py-2 rounded-full text-xs font-bold" data-filter="3d-render">
+                    3D Visualizations
+                </button>
+            </div>
+
+            <!-- Gallery Grid -->
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" id="gallery-grid">
+
+                <!-- Item 0: SEVEN Al Ahsa Wide Render -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="seven-ksa 3d-render" data-src="assets/al_esra/seven_alahsa_wide.jpg" data-caption="SEVEN Al Ahsa — Master Aerial Architectural Visualization">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/al_esra/seven_alahsa_wide.jpg" alt="SEVEN Al Ahsa Destination" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[10px] font-bold shadow-sm">SEVEN KSA (Al Ahsa)</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">SEVEN Al Ahsa Master Destination</h4>
+                        <p class="text-xs text-theme-muted">High-resolution aerial visualization of the entertainment complex envelope.</p>
+                    </div>
+                </button>
+
+                <!-- Item 1: SEVEN Yanbu Aerial -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="seven-ksa curtain-wall" data-src="assets/al_esra/seven_yanbu_aerial.jpg" data-caption="SEVEN Yanbu — Aerial Waterfront View">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/al_esra/seven_yanbu_aerial.jpg" alt="SEVEN Yanbu" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[10px] font-bold shadow-sm">SEVEN KSA (Yanbu)</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">SEVEN Yanbu Waterfront Destination</h4>
+                        <p class="text-xs text-theme-muted">Aerial view of the massive entertainment center, canopy roof &amp; facades.</p>
+                    </div>
+                </button>
+
+                <!-- Item 2: SEVEN Yanbu Fins Installation -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="seven-ksa fabrication" data-src="assets/al_esra/seven_yanbu_fins.jpg" data-caption="SEVEN Yanbu — Fin Frames Erection by Crane">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/al_esra/seven_yanbu_fins.jpg" alt="SEVEN Yanbu Fin Frames" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-olive text-white text-[10px] font-bold shadow-sm">Fin Installation</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Vertical Architectural Fin Frame Erection</h4>
+                        <p class="text-xs text-theme-muted">Heavy crane installation of decorative fins over curved curtain wall glazing.</p>
+                    </div>
+                </button>
+
+                <!-- Item 3: SEVEN Madina Complex Facade -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="seven-ksa curtain-wall" data-src="assets/al_esra/seven_madina_facade.jpg" data-caption="SEVEN Madinah — Multi-level Parking &amp; Screen">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/al_esra/seven_madina_facade.jpg" alt="SEVEN Madinah Facade" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[10px] font-bold shadow-sm">SEVEN KSA (Madinah)</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">SEVEN Madinah Complex &amp; Parking</h4>
+                        <p class="text-xs text-theme-muted">Multi-storey parking with organic architectural screens &amp; colored fins.</p>
+                    </div>
+                </button>
+
+                <!-- Item 4: SEVEN Al Ahsa Night Construction -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="seven-ksa" data-src="assets/al_esra/seven_alahsa_site.jpg" data-caption="SEVEN Al Ahsa — Tower Crane Night Work">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/al_esra/seven_alahsa_site.jpg" alt="SEVEN Al Ahsa Site" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-sage text-white text-[10px] font-bold shadow-sm">Al Ahsa Site Office</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">SEVEN Al Ahsa Site Office Work</h4>
+                        <p class="text-xs text-theme-muted">Tower crane envelope installation and scaffold night operations.</p>
+                    </div>
+                </button>
+
+                <!-- Item 5: Duhail Building Elevations & Shop Drawings -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="shop-drawings curtain-wall" data-src="assets/portfolio_imgs/img_007.jpg" data-caption="Duhail Building — Elevations &amp; Shop Drawings">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-white">
+                        <img src="assets/portfolio_imgs/img_007.jpg" alt="Duhail Shop Drawing" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-olive text-white text-[10px] font-bold shadow-sm">AutoCAD Shop Drawing</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Duhail Commercial Complex (3B+G+2)</h4>
+                        <p class="text-xs text-theme-muted">Front, Left, Right &amp; Rear elevations with spider glass &amp; mullions.</p>
+                    </div>
+                </button>
+
+                <!-- Item 6: Duhail Fabrication Details -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="fabrication" data-src="assets/portfolio_imgs/img_008.jpg" data-caption="Duhail Building — Steel Bracket &amp; Spider Fabrication">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-white">
+                        <img src="assets/portfolio_imgs/img_008.jpg" alt="Fabrication Sheet" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[10px] font-bold shadow-sm">Fabrication Order</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Steel Bracket &amp; Glass Fabrication Orders</h4>
+                        <p class="text-xs text-theme-muted">Section details, splice connection brackets, and glass panel schedules.</p>
+                    </div>
+                </button>
+
+                <!-- Item 7: Al Kawary Hotel Tower -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="curtain-wall" data-src="assets/portfolio_imgs/img_014.jpg" data-caption="Al Kawary Hotel Tower (3B+G+M+10T)">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/al_kawary_tower_clean.jpg" alt="Al Kawary Tower" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-sage text-white text-[10px] font-bold shadow-sm">Site Execution</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Al Kawary Hotel Tower (10 Storeys)</h4>
+                        <p class="text-xs text-theme-muted">Full curtain wall facade, ACP cladding, and aluminum entrance packages.</p>
+                    </div>
+                </button>
+
+                <!-- Item 8: D-Clad Factory Perforated Facade -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="fabrication" data-src="assets/portfolio_imgs/img_023.jpg" data-caption="D-Clad Factory Building — Perforated Screen &amp; ACP">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/portfolio_imgs/img_023.jpg" alt="D Clad Factory" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-bronze text-white text-[10px] font-bold shadow-sm">ACP &amp; CNC Screen</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">D-Clad Factory Perforated Envelope</h4>
+                        <p class="text-xs text-theme-muted">High-spec CNC decorative cladding over curtain wall glass frontage.</p>
+                    </div>
+                </button>
+
+                <!-- Item 9: Doha Bank Commercial Spider Glass -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="curtain-wall shop-drawings" data-src="assets/portfolio_imgs/img_035.jpg" data-caption="Doha Bank — Structural Glazing &amp; Spider Assemblies">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/portfolio_imgs/img_035.jpg" alt="Doha Bank" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-olive text-white text-[10px] font-bold shadow-sm">Spider Glass</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Doha Bank Commercial Glazing</h4>
+                        <p class="text-xs text-theme-muted">Frameless spider glazing assemblies and architectural cladding retrofits.</p>
+                    </div>
+                </button>
+
+                <!-- Item 10: 11 School Package Windows & CW -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="shop-drawings" data-src="assets/portfolio_imgs/img_042.jpg" data-caption="Qatar 11 Ministry Schools Package">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-white">
+                        <img src="assets/portfolio_imgs/img_042.jpg" alt="Schools Package" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[10px] font-bold shadow-sm">Fenestration Package</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">11 Qatar Ministry Schools Package</h4>
+                        <p class="text-xs text-theme-muted">Standardized window &amp; curtain wall shop drawings for Bojamhoor.</p>
+                    </div>
+                </button>
+
+                <!-- Item 11: Falcon Factory Fabrication Sheets -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="fabrication shop-drawings" data-src="assets/portfolio_imgs/img_030.jpg" data-caption="Falcon Factory — Glass &amp; Aluminum Fabrication Order">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-white">
+                        <img src="assets/portfolio_imgs/img_030.jpg" alt="Falcon Factory Fabrication" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-olive text-white text-[10px] font-bold shadow-sm">Fabrication Order</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Falcon Factory Fabrication Orders</h4>
+                        <p class="text-xs text-theme-muted">Aluminum transom/mullion fabrication orders &amp; glass size lists.</p>
+                    </div>
+                </button>
+
+                <!-- Item 12: 3D Visualization Showcase -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="3d-render" data-src="assets/portfolio_imgs/img_048.jpg" data-caption="Commercial &amp; Industrial 3D Visualizations">
+                    <div class="aspect-[16/10] overflow-hidden relative bg-theme-cream">
+                        <img src="assets/portfolio_imgs/img_048.jpg" alt="3D Designs" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" loading="lazy" decoding="async">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-white/95 text-theme-olive text-[10px] font-bold shadow-sm">Lumion 3D</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Commercial &amp; Logistics Parks 3D</h4>
+                        <p class="text-xs text-theme-muted">Collection of Lumion &amp; SketchUp visualizations for GCC clients.</p>
+                    </div>
+                </button>
+
+                <!-- Highlighted Fabrication Drawings inside Gallery Filter -->
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="fabrication seven-ksa" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20141018.png" data-caption="Sulaiman Habib (Ref 8353) — Feature Wall Type-1 Exploded Isometric">
+                    <div class="dwg-frame aspect-[16/10] p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20141018.png" alt="Sulaiman Habib Exploded Isometric" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-olive text-white text-[10px] font-bold shadow-sm">Al-Esra Fab DWG</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">Sulaiman Habib Type-1 Exploded Iso</h4>
+                        <p class="text-xs text-theme-muted">Full aluminum frame &amp; cladding panel assembly sequencing.</p>
+                    </div>
+                </button>
+
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="fabrication seven-ksa" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150039.png" data-caption="SEVEN Yanbu — Building B7 FIN-C Cut Lengths &amp; Miter Schedule">
+                    <div class="dwg-frame aspect-[16/10] p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150039.png" alt="SEVEN Yanbu FIN-C Cut Lengths" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-bronze text-white text-[10px] font-bold shadow-sm">Yanbu B7 Fab DWG</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">SEVEN Yanbu FIN-C Cut Schedule</h4>
+                        <p class="text-xs text-theme-muted">Plant cutting lengths &amp; miter angles for roof canopy fins.</p>
+                    </div>
+                </button>
+
+                <button type="button" class="gallery-item lightbox-trigger text-left card-cream rounded-2xl overflow-hidden group cursor-pointer" data-category="fabrication seven-ksa" data-src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150624.png" data-caption="SEVEN Madinah — Wellness Building Parapet Coping Key Plan">
+                    <div class="dwg-frame aspect-[16/10] p-2 overflow-hidden relative">
+                        <img src="assets/al_esra/fabrication_dwg/Screenshot%202026-12-29%20150624.png" alt="SEVEN Madinah Wellness Coping Key Plan" class="w-full h-full group-hover:scale-[1.03] transition duration-300">
+                        <span class="absolute top-3 left-3 px-2.5 py-1 rounded-full bg-theme-sage text-white text-[10px] font-bold shadow-sm">Madinah Fab DWG</span>
+                    </div>
+                    <div class="p-4 space-y-1">
+                        <h4 class="text-theme-charcoal font-heading font-bold text-sm">SEVEN Madinah Parapet Coping Plan</h4>
+                        <p class="text-xs text-theme-muted">Curved Wellness Building coping modules &amp; released portion.</p>
+                    </div>
+                </button>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Technical Competencies & Software Matrix -->
+    <section id="expertise" class="py-20 relative">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto space-y-3 mb-14">
+                <span class="eyebrow-rule justify-center">Engineering Competencies</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                    Core Technical <span class="text-theme-olive">Strengths</span>
+                </h2>
+                <p class="text-theme-muted text-sm sm:text-base">
+                    Complete proficiency across the full lifecycle of architectural facade drafting and technical coordination.
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                <div class="p-6 rounded-2xl card-arch space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-cubes-stacked"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-theme-charcoal">Curtain Wall Systems</h3>
+                    <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                        Extensive experience in Stick and Unitized curtain wall systems, transoms, mullions, thermal break profiles, anchor bracket fixing details, and expansion joints.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl card-arch space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-drafting-compass"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-theme-charcoal">Shop &amp; Fabrication Detailing</h3>
+                    <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                        Precision AutoCAD 2D drafting with plant fabrication cutting lists, unfolded aluminum sheets, glass optimization schedules, and structural connection details.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl card-arch space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-mountain-city"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-theme-charcoal">Skylights &amp; Spider Glazing</h3>
+                    <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                        Frameless spider glass partitions, complex canopies, architectural skylights up to 6,500 m², and glass shower enclosures.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl card-arch space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-layer-group"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-theme-charcoal">Cladding &amp; Architectural Fins</h3>
+                    <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                        ACP panel grooving, GRC decorative facade elements, decorative vertical fin frames, curved parapet coping systems, and perforated screens.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl card-arch space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-calculator"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-theme-charcoal">Quantity Surveying &amp; MTO</h3>
+                    <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                        Material Take-Offs (MTO) for concrete, steel, glass, and aluminum. Bill of Quantities (BOQ), Method of Statements (MTS), and MAS/RFIs.
+                    </p>
+                </div>
+
+                <div class="p-6 rounded-2xl card-arch space-y-3">
+                    <div class="w-12 h-12 rounded-xl bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl">
+                        <i class="fa-solid fa-vr-cardboard"></i>
+                    </div>
+                    <h3 class="text-lg font-heading font-bold text-theme-charcoal">3D Modeling &amp; Visualization</h3>
+                    <p class="text-xs sm:text-sm text-theme-muted leading-relaxed">
+                        Photorealistic rendering with SketchUp, Lumion, and V-Ray. Coordination and clash resolution with Revit Architecture and Navisworks.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Software Proficiency Strip -->
+            <div class="mt-10 p-6 sm:p-7 rounded-3xl card-arch">
+                <h4 class="text-xs font-bold text-theme-olive uppercase tracking-widest mb-5 text-center">
+                    Technical Software Tooling
+                </h4>
+                <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-3.5 text-center">
+                    <div class="p-3.5 rounded-2xl bg-theme-ivory border border-theme-border">
+                        <span class="block text-sm font-bold text-theme-charcoal">AutoCAD 2D &amp; 3D</span>
+                        <span class="text-[10px] text-theme-olive font-bold">Primary / Expert</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-theme-ivory border border-theme-border">
+                        <span class="block text-sm font-bold text-theme-charcoal">SketchUp</span>
+                        <span class="text-[10px] text-theme-olive font-bold">Advanced 3D</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-theme-ivory border border-theme-border">
+                        <span class="block text-sm font-bold text-theme-charcoal">Revit Architecture</span>
+                        <span class="text-[10px] text-theme-olive font-bold">Basic Knowledge</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-theme-ivory border border-theme-border">
+                        <span class="block text-sm font-bold text-theme-charcoal">Lumion</span>
+                        <span class="text-[10px] text-theme-olive font-bold">Photorealistic</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-theme-ivory border border-theme-border">
+                        <span class="block text-sm font-bold text-theme-charcoal">V-Ray &amp; Enscape</span>
+                        <span class="text-[10px] text-theme-olive font-bold">Rendering</span>
+                    </div>
+                    <div class="p-3.5 rounded-2xl bg-theme-ivory border border-theme-border">
+                        <span class="block text-sm font-bold text-theme-charcoal">Inventor &amp; Navisworks</span>
+                        <span class="text-[10px] text-theme-olive font-bold">Clash Analysis</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Career & Engineering Timeline -->
+    <section id="experience" class="py-20 section-alt border-t border-theme-border">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center space-y-2.5 mb-14">
+                <span class="eyebrow-rule justify-center">9+ Yrs Facade • 5+ Yrs Building Construction</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                    Career History &amp; <span class="text-theme-olive">Experience</span>
+                </h2>
+            </div>
+
+            <div class="space-y-7 relative before:absolute before:inset-y-2 before:left-7 before:w-px before:bg-theme-borderStrong">
+
+                <!-- Position 1 -->
+                <div class="relative flex items-start gap-5 sm:gap-6">
+                    <div class="w-14 h-14 rounded-2xl bg-theme-olive text-white flex items-center justify-center text-lg shadow-sm z-10 shrink-0">
+                        <i class="fa-solid fa-building"></i>
+                    </div>
+                    <div class="p-6 sm:p-7 rounded-2xl card-cream flex-1 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-heading font-extrabold text-theme-charcoal">Facade Technical Engineer / Senior Facade Draughtsman</h3>
+                                <p class="text-xs sm:text-sm font-bold text-theme-olive">Al-Esra Aluminum • Madinah, Saudi Arabia (KSA)</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-theme-oliveTint text-theme-olive border border-theme-sage/35 text-xs font-bold self-start sm:self-auto shrink-0">
+                                Jan 2025 – Present
+                            </span>
+                        </div>
+                        <p class="text-theme-muted text-xs sm:text-sm leading-relaxed">
+                            Managing comprehensive shop drawings, fabrication detailing, and design coordination for SEVEN Entertainment Ventures KSA (Madinah, Yanbu, Tabuk, Al Ahsa) and Sulaiman Habib Feature Wall packages. Handling stick/unitized curtain walls, curved parapet coping, roof canopy fins, ACP cladding, clash analysis with consultants, and plant cutting lists.
+                        </p>
+                        <div class="p-3 rounded-xl bg-white border border-theme-border text-xs text-theme-muted flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <span><strong class="text-theme-charcoal">Technical Manager Reference:</strong> Eng. Mohammed Niazy (Esra Company)</span>
+                            <span class="text-theme-olive font-mono font-bold">+966 593954691</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Position 2 -->
+                <div class="relative flex items-start gap-5 sm:gap-6">
+                    <div class="w-14 h-14 rounded-2xl bg-theme-oliveTint text-theme-olive border border-theme-sage/35 flex items-center justify-center text-lg shadow-sm z-10 shrink-0">
+                        <i class="fa-solid fa-helmet-safety"></i>
+                    </div>
+                    <div class="p-6 sm:p-7 rounded-2xl card-cream flex-1 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-lg sm:text-xl font-heading font-extrabold text-theme-charcoal">Facade Technical Engineer</h3>
+                                <p class="text-xs sm:text-sm font-bold text-theme-olive">Alumart Trading &amp; Contracting Co. • Doha, Qatar</p>
+                            </div>
+                            <span class="px-3 py-1 rounded-full bg-white text-theme-muted border border-theme-border text-xs font-bold self-start sm:self-auto shrink-0">
+                                Sep 2017 – Oct 2024 (7+ Years)
+                            </span>
+                        </div>
+                        <p class="text-theme-muted text-xs sm:text-sm leading-relaxed">
+                            Prepared detailed architectural and structural shop drawings, fabrication sheets, and system details for major landmark projects including Duhail Commercial Projects, Doha Immigration 6,500 m² Skylight (Novum), MOI Complexes (Bojamhoor), 11 Qatar Ministry Schools, Mall of Qatar Oasis, and high-rise commercial towers.
+                        </p>
+                        <div class="p-3 rounded-xl bg-white border border-theme-border text-xs text-theme-muted flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <span><strong class="text-theme-charcoal">General Manager Reference:</strong> Eng. Sayed Omran Mahmoud</span>
+                            <span class="text-theme-olive font-mono font-bold">+974 66645290</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Position 3 -->
+                <div class="relative flex items-start gap-5 sm:gap-6">
+                    <div class="w-14 h-14 rounded-2xl bg-white text-theme-muted border border-theme-border flex items-center justify-center text-lg shadow-sm z-10 shrink-0">
+                        <i class="fa-solid fa-compass"></i>
+                    </div>
+                    <div class="p-6 rounded-2xl card-cream flex-1 space-y-2">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-lg font-heading font-bold text-theme-charcoal">Technical Engineer</h3>
+                                <p class="text-xs font-semibold text-theme-olive">Blue Castle Construction Co. • Kerala, India</p>
+                            </div>
+                            <span class="text-xs text-theme-muted font-semibold">Feb 2016 – Aug 2017</span>
+                        </div>
+                        <p class="text-theme-muted text-xs sm:text-sm leading-relaxed">
+                            Quantity surveying (QS), statutory authority planning submissions, structural Bill of Quantities (BOQ), and contractor submittals.
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Position 4 -->
+                <div class="relative flex items-start gap-5 sm:gap-6">
+                    <div class="w-14 h-14 rounded-2xl bg-white text-theme-muted border border-theme-border flex items-center justify-center text-lg shadow-sm z-10 shrink-0">
+                        <i class="fa-solid fa-graduation-cap"></i>
+                    </div>
+                    <div class="p-6 rounded-2xl card-cream flex-1 space-y-2">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <h3 class="text-lg font-heading font-bold text-theme-charcoal">Technical Engineer &amp; Draftsman</h3>
+                                <p class="text-xs font-semibold text-theme-olive">Sudheesh &amp; Sudev Consultant • Kerala, India</p>
+                            </div>
+                            <span class="text-xs text-theme-muted font-semibold">Sep 2012 – Jan 2016</span>
+                        </div>
+                        <p class="text-theme-muted text-xs sm:text-sm leading-relaxed">
+                            Engineering coordination, religious &amp; commercial architecture detailing, structural layouts, and permit documentation.
+                        </p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Direct Connect -->
+    <section id="contact" class="py-20 section-cream border-t border-theme-border relative">
+        <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center space-y-8">
+            <div class="space-y-3">
+                <span class="eyebrow-rule justify-center">Connect &amp; Inquire</span>
+                <h2 class="text-3xl sm:text-4xl font-heading font-extrabold text-theme-charcoal">
+                    Let's Discuss Your <span class="text-theme-olive">Facade Projects</span>
+                </h2>
+                <p class="text-theme-muted text-sm sm:text-base max-w-xl mx-auto">
+                    Available for Senior Facade Draughtsman / Facade Technical Engineer positions, technical fabrication &amp; shop drawing packages, GCC consultancy, or back-office engineering coordination.
+                </p>
+            </div>
+
+            <!-- Contact Cards -->
+            <div class="grid grid-cols-1 sm:grid-cols-3 gap-5">
+                <a href="https://wa.me/919526465619" target="_blank" rel="noopener noreferrer" class="p-6 rounded-2xl card-arch space-y-2 group">
+                    <div class="w-12 h-12 rounded-full bg-theme-oliveTint text-theme-olive flex items-center justify-center text-2xl mx-auto group-hover:scale-110 transition">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </div>
+                    <h4 class="text-theme-charcoal font-bold text-sm">Direct WhatsApp</h4>
+                    <p class="text-xs text-theme-olive font-mono font-bold">+91 9526465619</p>
+                    <span class="text-[11px] text-theme-muted block">Instant Chat &amp; Drawings</span>
+                </a>
+
+                <a href="tel:+918606771158" class="p-6 rounded-2xl card-arch space-y-2 group">
+                    <div class="w-12 h-12 rounded-full bg-theme-oliveTint text-theme-olive flex items-center justify-center text-xl mx-auto group-hover:scale-110 transition">
+                        <i class="fa-solid fa-phone"></i>
+                    </div>
+                    <h4 class="text-theme-charcoal font-bold text-sm">Phone Call</h4>
+                    <p class="text-xs text-theme-olive font-mono font-bold">+91 8606771158</p>
+                    <span class="text-[11px] text-theme-muted block">India &amp; GCC Available</span>
+                </a>
+
+                <a href="mailto:shafeekmaliyekkalpgdi@gmail.com" class="p-6 rounded-2xl card-arch space-y-2 group">
+                    <div class="w-12 h-12 rounded-full bg-theme-oliveTint text-theme-bronze flex items-center justify-center text-xl mx-auto group-hover:scale-110 transition">
+                        <i class="fa-solid fa-envelope"></i>
+                    </div>
+                    <h4 class="text-theme-charcoal font-bold text-sm">Official Email</h4>
+                    <p class="text-[11px] text-theme-bronze font-mono font-semibold truncate">shafeekmaliyekkalpgdi@gmail.com</p>
+                    <span class="text-[11px] text-theme-muted block">Technical Enquiries</span>
+                </a>
+            </div>
+
+            <!-- Footer Action Buttons -->
+            <div class="pt-2 flex flex-wrap justify-center gap-3.5">
+                <a href="assets/Shafeekmaliyekkal_Cv_2026.pdf" target="_blank" download class="px-6 py-3.5 rounded-full bg-theme-olive hover:bg-theme-oliveDark text-white font-bold text-sm shadow-sm transition flex items-center gap-2">
+                    <i class="fa-solid fa-file-pdf"></i>
+                    <span>Download CV 2026 (PDF)</span>
+                </a>
+                <a href="https://drive.google.com/drive/folders/1gdchyxZ_yVtRHozY6W4M5m_vpaXSCDhz?usp=drive_link" target="_blank" rel="noopener noreferrer" class="px-6 py-3.5 rounded-full bg-white hover:bg-theme-oliveTint border border-theme-border text-theme-charcoal font-bold text-sm transition flex items-center gap-2">
+                    <i class="fa-brands fa-google-drive text-theme-bronze"></i>
+                    <span>Google Drive Projects Archive</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-7 bg-theme-charcoal text-xs text-[#C6C9BC]">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4">
+            <p>© 2026 Shafeek Maliyekkal. Senior Facade Draughtsman / Facade Technical Engineer.</p>
+            <div class="flex items-center gap-4">
+                <a href="https://www.linkedin.com/in/shafeek-maliyekkal-728000179" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="LinkedIn"><i class="fa-brands fa-linkedin text-base"></i></a>
+                <a href="https://wa.me/919526465619" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp text-base"></i></a>
+                <a href="https://drive.google.com/drive/folders/1gdchyxZ_yVtRHozY6W4M5m_vpaXSCDhz?usp=drive_link" target="_blank" rel="noopener noreferrer" class="hover:text-white transition" aria-label="Google Drive"><i class="fa-brands fa-google-drive text-base"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Lightbox Inspection Modal (With Zoom & Prev/Next Keyboard Navigation) -->
+    <div id="lightbox-modal" role="dialog" aria-modal="true" aria-label="Drawing and photo preview" class="fixed inset-0 z-[60] bg-[#1E2019]/92 backdrop-blur-md hidden flex flex-col items-center justify-center p-3 sm:p-6">
+        <!-- Top Toolbar -->
+        <div class="absolute top-4 right-4 left-4 flex items-center justify-between gap-3 z-50 pointer-events-none">
+            <span id="lightbox-counter" class="pointer-events-auto px-3 py-1.5 rounded-full bg-white/15 text-white text-xs font-semibold backdrop-blur-sm"></span>
+            <div class="flex items-center gap-2 pointer-events-auto">
+                <button id="lightbox-zoom-btn" type="button" class="px-3.5 py-1.5 rounded-full bg-white/15 hover:bg-white/25 text-white text-xs font-bold flex items-center gap-1.5 transition border border-white/20" title="Toggle Zoom">
+                    <i class="fa-solid fa-magnifying-glass-plus"></i>
+                    <span class="hidden sm:inline">Zoom</span>
+                </button>
+                <a id="lightbox-open-btn" href="#" target="_blank" rel="noopener noreferrer" class="px-3.5 py-1.5 rounded-full bg-theme-olive hover:bg-theme-sage text-white text-xs font-bold flex items-center gap-1.5 transition">
+                    <i class="fa-solid fa-up-right-from-square text-[10px]"></i>
+                    <span class="hidden sm:inline">Open Full</span>
+                </a>
+                <button id="lightbox-close-btn" type="button" class="w-9 h-9 rounded-full bg-white hover:bg-theme-oliveTint text-theme-charcoal flex items-center justify-center transition shadow-md" aria-label="Close preview">
+                    <i class="fa-solid fa-xmark text-base"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Prev / Next Arrows -->
+        <button id="lightbox-prev-btn" type="button" class="absolute left-3 sm:left-5 top-1/2 -translate-y-1/2 z-50 w-10 h-10 rounded-full bg-white/15 hover:bg-white text-white hover:text-theme-charcoal flex items-center justify-center transition border border-white/25" aria-label="Previous image">
+            <i class="fa-solid fa-chevron-left"></i>
+        </button>
+        <button id="lightbox-next-btn" type="button" class="absolute right-3 sm:right-5 top-1/2 -translate-y-1/2 z-50 w-10 h-10 rounded-full bg-white/15 hover:bg-white text-white hover:text-theme-charcoal flex items-center justify-center transition border border-white/25" aria-label="Next image">
+            <i class="fa-solid fa-chevron-right"></i>
+        </button>
+
+        <!-- Image Viewport -->
+        <div id="lightbox-stage" class="max-w-6xl w-full max-h-[82vh] overflow-auto flex items-center justify-center rounded-xl">
+            <img id="lightbox-img" src="" alt="Drawing Inspection" class="max-h-[78vh] max-w-full object-contain rounded-xl shadow-2xl bg-white">
+        </div>
+        <p id="lightbox-caption" class="text-white text-xs sm:text-sm mt-3.5 text-center font-medium bg-white/12 px-5 py-2 rounded-full border border-white/15 max-w-3xl backdrop-blur-sm"></p>
+    </div>
+
+    <!-- Scripts -->
+    <script>
+        // Mobile Navigation Toggle
+        const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const mobileLinks = document.querySelectorAll('.mobile-link');
+
+        mobileMenuBtn.addEventListener('click', () => {
+            const isHidden = mobileMenu.classList.toggle('hidden');
+            mobileMenuBtn.setAttribute('aria-expanded', String(!isHidden));
+        });
+
+        mobileLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                mobileMenu.classList.add('hidden');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+
+        // Fabrication Drawings Sub-filter
+        const fabFilterBtns = document.querySelectorAll('#fab-filters button');
+        const fabItems = document.querySelectorAll('.fab-item');
+
+        fabFilterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                fabFilterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-fab-filter');
+                fabItems.forEach(item => {
+                    const group = item.getAttribute('data-fab-group');
+                    item.classList.toggle('hidden', filterValue !== 'all' && group !== filterValue);
+                });
+            });
+        });
+
+        // Main Gallery Filter
+        const filterBtns = document.querySelectorAll('#gallery-filters button');
+        const galleryItems = document.querySelectorAll('.gallery-item');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filterValue = btn.getAttribute('data-filter');
+                galleryItems.forEach(item => {
+                    if (filterValue === 'all') {
+                        item.classList.remove('hidden');
+                    } else {
+                        const categories = item.getAttribute('data-category') || '';
+                        item.classList.toggle('hidden', !categories.split(/\s+/).includes(filterValue));
+                    }
+                });
+            });
+        });
+
+        // Accessible Lightbox with Zoom & Prev/Next
+        const lightboxModal = document.getElementById('lightbox-modal');
+        const lightboxImg = document.getElementById('lightbox-img');
+        const lightboxCaption = document.getElementById('lightbox-caption');
+        const lightboxCounter = document.getElementById('lightbox-counter');
+        const lightboxOpenBtn = document.getElementById('lightbox-open-btn');
+        const lightboxZoomBtn = document.getElementById('lightbox-zoom-btn');
+        const lightboxCloseBtn = document.getElementById('lightbox-close-btn');
+        const lightboxPrevBtn = document.getElementById('lightbox-prev-btn');
+        const lightboxNextBtn = document.getElementById('lightbox-next-btn');
+
+        let activeList = [];
+        let activeIndex = 0;
+
+        function resetZoom() {
+            lightboxImg.classList.remove('is-zoomed');
+            lightboxZoomBtn.innerHTML = '<i class="fa-solid fa-magnifying-glass-plus"></i><span class="hidden sm:inline">Zoom</span>';
+        }
+
+        function renderLightboxItem() {
+            const trigger = activeList[activeIndex];
+            if (!trigger) return;
+            const src = trigger.getAttribute('data-src') || '';
+            const caption = trigger.getAttribute('data-caption') || 'Technical Drawing / Photo Preview';
+            lightboxImg.src = src;
+            lightboxOpenBtn.href = src;
+            lightboxCaption.textContent = caption;
+            lightboxCounter.textContent = activeList.length > 1 ? `${activeIndex + 1} / ${activeList.length}` : '';
+            resetZoom();
+        }
+
+        function openLightboxFromTrigger(trigger) {
+            // Collect visible triggers in the same section container for smooth Prev/Next browsing
+            const scope = trigger.closest('#fab-grid, #gallery-grid, #projects') || document;
+            activeList = Array.from(scope.querySelectorAll('.lightbox-trigger')).filter(el => !el.classList.contains('hidden'));
+            activeIndex = Math.max(0, activeList.indexOf(trigger));
+            renderLightboxItem();
+            lightboxModal.classList.remove('hidden');
+            document.body.style.overflow = 'hidden';
+            lightboxCloseBtn.focus();
+        }
+
+        function closeLightbox() {
+            if (lightboxModal.classList.contains('hidden')) return;
+            lightboxModal.classList.add('hidden');
+            lightboxImg.src = '';
+            resetZoom();
+            document.body.style.overflow = '';
+        }
+
+        function stepLightbox(delta) {
+            if (activeList.length < 2) return;
+            activeIndex = (activeIndex + delta + activeList.length) % activeList.length;
+            renderLightboxItem();
+        }
+
+        document.querySelectorAll('.lightbox-trigger').forEach(trigger => {
+            trigger.addEventListener('click', () => openLightboxFromTrigger(trigger));
+        });
+
+        lightboxCloseBtn.addEventListener('click', closeLightbox);
+        lightboxPrevBtn.addEventListener('click', () => stepLightbox(-1));
+        lightboxNextBtn.addEventListener('click', () => stepLightbox(1));
+
+        function toggleZoom() {
+            const zoomed = lightboxImg.classList.toggle('is-zoomed');
+            lightboxZoomBtn.innerHTML = zoomed
+                ? '<i class="fa-solid fa-magnifying-glass-minus"></i><span class="hidden sm:inline">Fit</span>'
+                : '<i class="fa-solid fa-magnifying-glass-plus"></i><span class="hidden sm:inline">Zoom</span>';
+        }
+        lightboxZoomBtn.addEventListener('click', toggleZoom);
+        lightboxImg.addEventListener('click', toggleZoom);
+
+        lightboxModal.addEventListener('click', (e) => {
+            if (e.target === lightboxModal || e.target.id === 'lightbox-stage') {
+                closeLightbox();
+            }
+        });
+
+        document.addEventListener('keydown', (e) => {
+            if (lightboxModal.classList.contains('hidden')) return;
+            if (e.key === 'Escape') closeLightbox();
+            if (e.key === 'ArrowLeft') stepLightbox(-1);
+            if (e.key === 'ArrowRight') stepLightbox(1);
+        });
+    </script>
+</body>
+</html>
